@@ -36,7 +36,7 @@ jobs:
           enablement: false
 
       - name: Install ghactl
-        uses: action-stars/ghactl-action@ee93644a33e63f19d4af8cee920710fdff236af8 # v0.1.0
+        uses: action-stars/ghactl-action@a980637e02432e06da7d86f5de07c0cc62e0f614 # v0.2.0
         with:
           token: ${{ github.token }}
           version: latest
